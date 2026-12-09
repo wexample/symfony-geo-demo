@@ -1,6 +1,6 @@
 # symfony-geo-demo
 
-Version: 2.0.39
+Version: 2.0.40
 
 Demo of symfony-geo: located addresses on a map, and a road between them
 
